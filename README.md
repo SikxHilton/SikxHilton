@@ -18,6 +18,14 @@
 
 ---
 
+## SIKX HILTON — Independent Physics Research Team (IPRT)
+
+Sikx Hilton is the founder and research director of the Independent Physics Research Team (IPRT), with an open research archive in theoretical physics, cosmology, quantum foundations and formal verification.
+
+**Official research website:** [SIKX HILTON - IPRT Observatory](https://sikxhilton.github.io/)
+
+**Official GitHub profile:** [SikxHilton on GitHub](https://github.com/SikxHilton) · **Researcher identity:** [ORCID](https://orcid.org/0009-0004-3405-7467)
+
 ## Explore the Observatory
 
 Our public research website is the main entrance to IPRT. Explore the interactive publication library, read journal articles, follow research releases and participate in GitHub-authenticated scientific discussions. No account is required to read the website.
