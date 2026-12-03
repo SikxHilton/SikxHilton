@@ -76,6 +76,8 @@ The use of this infrastructure is a stated research goal; it does not imply that
 
 ## Research Records
 
+- [**IPRT Observatory — official research website and Science Journal**](https://sikxhilton.github.io)
+
 - [ORCID profile](https://orcid.org/0009-0004-3405-7467)
 - [GitHub profile](https://github.com/SikxHilton)
 - [Zenodo publication catalog](PUBLICATIONS.md)
