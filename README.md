@@ -1,6 +1,6 @@
 <div align="center">
 
-[![IPRT Observatory — Beyond the known universe. Click to enter the official website.](assets/iprt-observatory-banner.svg)](https://sikxhilton.github.io/)
+[![IPRT Observatory — Beyond the known universe. Click to enter the official website.](assets/iprt-observatory-banner.svg?v=obsidian)](https://sikxhilton.github.io/)
 
 # IPRT Observatory
 
@@ -12,7 +12,7 @@
 
 [Research Library](https://sikxhilton.github.io/#library) · [Science Journal](https://sikxhilton.github.io/#journal) · [Verification Lab](https://sikxhilton.github.io/verification/) · [Announcements](https://sikxhilton.github.io/announcements/)
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--3405--7467-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-3405-7467)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--3405--7467-555861?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-3405-7467)
 
 </div>
 
@@ -60,7 +60,7 @@ The initial Lean 4 laboratory baseline has been integrated into the private rese
 
 <div align="center">
 
-[![IPRT organizational diagram](assets/iprt-organization.svg)](https://sikxhilton.github.io/#team)
+[![IPRT organizational diagram](assets/iprt-organization.svg?v=obsidian)](https://sikxhilton.github.io/#team)
 
 </div>
 
